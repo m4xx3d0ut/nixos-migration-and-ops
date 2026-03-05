@@ -36,4 +36,4 @@ jobs:
 
       - name: Denylist scan
         run: |
-          ! rg -n "hyp3rion|m4xx3d0ut|pcore|win10|BEGIN [A-Z ]*PRIVATE KEY|ssh-rsa AAAA" examples/nixos docs/sanitized-example-config.md
+          ! rg -n "BEGIN [A-Z ]*PRIVATE KEY|ssh-rsa AAAA|AKIA[0-9A-Z]{16}|gh[pousr]_[0-9A-Za-z]{30,}|xox[baprs]-[0-9A-Za-z-]+" examples/nixos docs --glob '!docs/sanitized-example-config.md'

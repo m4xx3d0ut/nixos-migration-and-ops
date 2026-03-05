@@ -59,7 +59,7 @@ Use these checks before push:
 
 ```bash
 nix run nixpkgs#gitleaks -- detect --source examples/nixos --no-git
-rg -n "hyp3rion|m4xx3d0ut|pcore|win10|BEGIN .* PRIVATE KEY|ssh-rsa AAAA" examples/nixos docs
+rg -n "BEGIN [A-Z ]*PRIVATE KEY|ssh-rsa AAAA|AKIA[0-9A-Z]{16}|gh[pousr]_[0-9A-Za-z]{30,}|xox[baprs]-[0-9A-Za-z-]+" examples/nixos docs --glob '!docs/sanitized-example-config.md'
 nix flake show ./examples/nixos
 nix build ./examples/nixos#example-iso
 nix build ./examples/nixos#example-raw-efi
