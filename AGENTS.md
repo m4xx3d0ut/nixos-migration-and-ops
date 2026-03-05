@@ -4,6 +4,7 @@
 This repository is documentation-first. Canonical docs live under:
 - `docs/primer/` for migration and foundational ops (A-series equivalent)
 - `docs/advanced/` for the deeper 0-12 implementation path
+- `examples/nixos/` for a sanitized runnable NixOS example derived from the docs
 
 Keep substantive edits in canonical `docs/` files. Follow the numeric slug pattern used in each track (for example `docs/advanced/07-remote-install-and-fleet-deploy.md`).
 
@@ -14,6 +15,8 @@ Use these checks locally:
 - `rg --files docs` to confirm file placement and naming.
 - `rg -n "TODO|TBD|FIXME" docs/**/*.md` to catch unfinished edits.
 - `markdownlint docs/**/*.md README.md` for Markdown linting (if installed).
+- `nix flake show ./examples/nixos` to validate example flake shape.
+- `nix run nixpkgs#gitleaks -- detect --source examples/nixos --no-git` for leak scanning.
 
 When editing command examples, prefer commands already used across the guides (for example `nix flake check` and `sudo nixos-rebuild switch --flake .#<host>`).
 

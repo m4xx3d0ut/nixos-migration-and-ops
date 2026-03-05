@@ -30,6 +30,8 @@ This repository is organized into two tracks:
 - Repo bootstrap on build host: [Primer 02](docs/primer/02-build-host-bootstrap.md)
 - Day-to-day package/update/rollback ops: [Primer 03](docs/primer/03-basic-nixos-ops.md)
 - Home Manager operating model: [Primer 04](docs/primer/04-home-manager-basics.md)
+- Sanitized runnable config example: [examples/nixos](examples/nixos/README.md)
+- Sanitization approach and guardrails: [sanitized-example-config](docs/sanitized-example-config.md)
 - Remote provisioning and deploy tooling: [Step 07](docs/advanced/07-remote-install-and-fleet-deploy.md)
 - Builder/cache/CI acceleration: [Step 08](docs/advanced/08-binary-cache-and-ci.md)
 - Promotion and rollout contracts: [Step 12](docs/advanced/12-release-and-rollout-policy.md)
